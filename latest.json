@@ -1,0 +1,12 @@
+{
+  "version": "1.4.0+6",
+  "notes": "Um instante, estou a acertar uns pormenores",
+  "notes_en": "One moment, I'm fine-tuning a few details",
+  "pub_date": "2026-12-27T00:16:11.372Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWjVaNnNLeUNuSWFIMjU3Rmh2Sy8rQmM2VDVvWnJNK0dEbjc2Q0NSM3FVbWRQQUZHa3EzZ1Z3eUdmMG9EQ2tMcVB2TE1JV01YeXlCV3hlTHJsZHhSUk9LMjg2TEV1RHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwNTcxCWZpbGU6U3VuRGVzay0xLjQuMC1pbnN0YWxsZXIubXNpClV4L1k5VGlGSk9ReGYwNUhWSk5rbzZRSjVRcVRYN1ZMemlBZXlsZ0VjRnNTY0REOFdYbVMvcmJRNlYzWmNvUHQ1cmpRdmh1OWtSMWF5cXlILzE2a0N3PT0K",
+      "url": "https://raw.githubusercontent.com/stn1337dev/diurna-atualizacoes/main/SunDesk-installer.msi"
+    }
+  }
+}
